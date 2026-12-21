@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 106.6 108.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #004f52;
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="cls-1" d="M.7,79.6v28.3h50.8v-28.3c0-14-11.4-25.4-25.4-25.4S.7,65.6.7,79.6M.7,25.9c0,14,11.4,25.4,25.4,25.4s25.4-11.4,25.4-25.4S40.2.5,26.1.5.7,11.9.7,25.9Z"/>
+    </clipPath>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.7.1, SVG Export Plug-In . SVG Version: 1.2.0 Build 142)  -->
+  <g>
+    <g id="Group_130">
+      <g id="Group_174">
+        <g class="cls-3">
+          <g id="Group_173">
+            <rect id="Rectangle_328" class="cls-2" y="17" width="2" height="91.5"/>
+            <rect id="Rectangle_329" class="cls-2" x="3.5" y="11" width="1.9" height="97.5"/>
+            <rect id="Rectangle_330" class="cls-2" x="7.1" y="7" width="1.9" height="101.5"/>
+            <rect id="Rectangle_331" class="cls-2" x="10.6" y="4" width="1.9" height="104.5"/>
+            <rect id="Rectangle_332" class="cls-2" x="14.1" y="2" width="1.8" height="106.5"/>
+            <rect id="Rectangle_333" class="cls-2" x="17.7" y="1" width="1.8" height="107.5"/>
+            <rect id="Rectangle_334" class="cls-2" x="21.2" width="1.7" height="108.5"/>
+            <rect id="Rectangle_335" class="cls-2" x="24.7" width="1.7" height="108.5"/>
+            <rect id="Rectangle_336" class="cls-2" x="28.3" width="1.6" height="108.5"/>
+            <rect id="Rectangle_337" class="cls-2" x="31.8" y="1" width="1.6" height="107.5"/>
+            <rect id="Rectangle_338" class="cls-2" x="35.3" y="2" width="1.5" height="106.5"/>
+            <rect id="Rectangle_339" class="cls-2" x="38.8" y="3" width="1.5" height="105.5"/>
+            <rect id="Rectangle_340" class="cls-2" x="42.4" y="6" width="1.5" height="102.5"/>
+            <rect id="Rectangle_341" class="cls-2" x="45.9" y="9" width="1.4" height="99.5"/>
+            <rect id="Rectangle_342" class="cls-2" x="49.4" y="15" width="1.4" height="93.5"/>
+          </g>
+        </g>
+      </g>
+      <g id="Group_175">
+        <path id="Path_161" class="cls-2" d="M106.6,107.9h-50.8v-28.3c0-14,11.4-25.4,25.4-25.4,14,0,25.4,11.4,25.4,25.4v28.3Z"/>
+        <path id="Path_162" class="cls-2" d="M106.6,25.9c0,14-11.4,25.4-25.4,25.4s-25.4-11.4-25.4-25.4S67.2.5,81.2.5h0c14,0,25.4,11.4,25.4,25.4"/>
+      </g>
+    </g>
+  </g>
+</svg>

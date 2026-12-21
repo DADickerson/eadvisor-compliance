@@ -1,0 +1,22 @@
+eAdvisor - static HTML version
+==============================
+
+Open index.html in a browser to view the site. Each page is a plain .html file
+you can edit in any text editor.
+
+  index.html            Home
+  about.html            About
+  services.html         Services
+  contact.html          Contact (custom quote form)
+  privacy-policy.html   Privacy Policy
+  404.html              Page not found
+
+Notes
+  - These were made from the PHP files in the "static" folder. The shared
+    header, footer and FAQ section (static/inc/) are now copied into each page,
+    so to change a menu link, phone number or FAQ, use your editor's
+    "Replace in Files" to update every page.
+  - Contact form: set action="" on the <form> in contact.html to a form service
+    (e.g. Formspree) so submissions are emailed to you. Until then it only shows
+    the thank-you message.
+  - Styles: css/layout.css. Images: images/.

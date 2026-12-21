@@ -1,0 +1,1480 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/logo.svg",
+                "alt": ""
+            },
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "About",
+                            "url": "{{page:about}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Services",
+                            "url": "{{page:services}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Contact",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "footer": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/logo-alt.svg",
+                "alt": "eAdvisor Compliance"
+            },
+            "text": "<p>Simple. Efficient. Personal. RIA compliance resources from a team that has guided investment advisors since 1995.</p>",
+            "link_url_2": "https://www.linkedin.com/company/eadvisor-compliance-inc./",
+            "items": [
+                {
+                    "aria_label": "Company",
+                    "heading": "Company",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Home",
+                                    "url": "{{page:index}}"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "About Us",
+                                    "url": "{{page:about}}"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Services",
+                                    "url": "{{page:services}}"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Contact",
+                                    "url": "{{page:contact}}"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "aria_label": "Services",
+                    "heading": "Services",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "New Advisor Registration",
+                                    "url": "{{page:services}}#service1"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Maintenance Services",
+                                    "url": "{{page:services}}#service2"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Self-Governance Services",
+                                    "url": "{{page:services}}#service3"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Unique Scenarios",
+                                    "url": "{{page:services}}#service4"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "heading": "Get in Touch",
+            "items_2": [
+                {
+                    "text": "Headquartered in Gainesville, FL"
+                }
+            ],
+            "items_3": [
+                {
+                    "uk_icon": "icon: receiver; ratio: .9",
+                    "link": {
+                        "$link": {
+                            "title": "352-331-1100",
+                            "url": "tel:352-331-1100"
+                        }
+                    }
+                },
+                {
+                    "uk_icon": "icon: mail; ratio: .9",
+                    "link": {
+                        "$link": {
+                            "title": "info@eadvisorcompliance.com",
+                            "url": "mailto:info@eadvisorcompliance.com"
+                        }
+                    }
+                }
+            ],
+            "link": {
+                "$link": {
+                    "title": "Get a Custom Quote",
+                    "url": "{{page:contact}}"
+                }
+            },
+            "text_2": "2026",
+            "text_3": "eAdvisor Compliance, Inc. All rights reserved. &nbsp;|",
+            "link_2": {
+                "$link": {
+                    "title": "Privacy Policy",
+                    "url": "{{page:privacy-policy}}"
+                }
+            },
+            "text_4": "<p>Website designed and developed by <a href=\"https://frankelagency.com\" target=\"_blank\" rel=\"noopener\">Frankel:</a></p>"
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "eAdvisor provides regulatory compliance consulting for registered investment advisors.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "text": "Simple. Efficient. Personal. Compliance",
+                    "text_2": "Solutions",
+                    "heading": "eAdvisor Compliance Offering RIA Compliance Solutions",
+                    "text_3": "With 30+ years of helping investment advisors navigate the ins and outs of federal and state RIA regulations, we aim to be your go-to for any and all questions.",
+                    "link": {
+                        "$link": {
+                            "title": "Contact Us",
+                            "url": "{{page:contact}}"
+                        }
+                    },
+                    "image": {
+                        "$img": "images/home-hero-element03.svg",
+                        "alt": ""
+                    },
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/home-hero-element01.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; bottom:10px; left:-150px; width:200px;",
+                            "uk_parallax": "y: -10,-300;"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/home-hero-element01.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; top:-125px; left:50%; width:200px;",
+                            "uk_parallax": "x: 0,-100;"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "section_secondary",
+                    "heading": "Details Can Cost You <u>Everything</u>",
+                    "text": "We’re here to help protect your business.",
+                    "cards": [
+                        {
+                            "data_reveal": "x:0;y:20;scale:1",
+                            "heading": "Stay Informed",
+                            "text": "<p>Our objective is to keep Investment Advisors informed on the ever-changing regulatory landscape encircling this industry.</p>",
+                            "image": {
+                                "$img": "images/home-icon01.svg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "data_reveal": "x:0;y:30;scale:1",
+                            "heading": "Ask Questions",
+                            "text": "<p>And get answers without always being charged.</p>",
+                            "image": {
+                                "$img": "images/home-icon02.svg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "cards_2": [
+                        {
+                            "data_reveal": "x:0;y:40;scale:1",
+                            "heading": "Talk With a Real Person",
+                            "text": "<p>When you call, you’ll speak directly with the person handling your account. No call centers, just personal service.</p>",
+                            "image": {
+                                "$img": "images/home-icon03.svg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "data_reveal": "x:0;y:50;scale:1",
+                            "heading": "Do What You Do Best",
+                            "text": "<p>With eAdvisor on your side, your time can be freed of compliance frustration, so that you’re able to provide for the financial needs of your clients.</p>",
+                            "image": {
+                                "$img": "images/home-icon04.svg",
+                                "alt": ""
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "section_default",
+                    "text": "Turn",
+                    "image": {
+                        "$img": "images/word-complexity.svg",
+                        "alt": ""
+                    },
+                    "text_2": "into action.",
+                    "text_3": "<strong>Need Consultation or Self-Governing Options?</strong>",
+                    "text_4": "We work directly with RIAs to help with regulatory necessities. We have tools that span from helping with year-round maintenance to one-on-one consulting through special situations. We’re here to serve you with what you need. No more, no less.",
+                    "text_5": "Our custom quote can list out the services that would benefit you.",
+                    "link": {
+                        "$link": {
+                            "title": "Custom Quote",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "section_dark",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/home-icon05.svg",
+                                "alt": ""
+                            },
+                            "data_spin": "1"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/home-icon06.svg",
+                                "alt": ""
+                            },
+                            "data_spin": "-1"
+                        }
+                    ],
+                    "heading": "Our Services",
+                    "text": "Scalable solutions for your advisory.",
+                    "text_2": "We’ve designed our services to help RIAs at every step of their journey. We can meet you where you’re at — whether that means guiding your business through initial compliance needs, SEC registration, or even step-by-step consultation for how to deal with a penalty.",
+                    "items_2": [
+                        {
+                            "text": "New Advisor Registration",
+                            "text_2": "<p>Give your business the best possible start (or transition) by leveraging our solutions to handle the set-up of your advisory practice from beginning to end.</p>",
+                            "text_3": "Sample Services:",
+                            "sub_items": [
+                                {
+                                    "item": "SEC and State RIA Registration"
+                                },
+                                {
+                                    "item": "Create Firm Brochures and Agreements"
+                                },
+                                {
+                                    "item": "Prepare Compliance Manuals"
+                                }
+                            ],
+                            "link": {
+                                "$link": {
+                                    "title": "See Full List",
+                                    "url": "{{page:services}}#service1"
+                                }
+                            }
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "Reporting Services",
+                            "text_2": "<p>There are ongoing needs to maintain registration for your existing Investment Advisory practice with the SEC or with your State Regulatory Agency. We’ll help you keep track of it all.</p>",
+                            "text_3": "Sample Services:",
+                            "sub_items": [
+                                {
+                                    "item": "IARD Administration"
+                                },
+                                {
+                                    "item": "Annual Report Checklist"
+                                },
+                                {
+                                    "item": "Registration Renewals"
+                                }
+                            ],
+                            "link": {
+                                "$link": {
+                                    "title": "See Full List",
+                                    "url": "{{page:services}}#service2"
+                                }
+                            }
+                        },
+                        {
+                            "text": "Self-Governance Services",
+                            "text_2": "<p>Advisors need to establish effective self-governance practices to defend and uphold your fiduciary duty. Our compliance tools are designed to help your operations meet the level of responsibility required by law.</p>",
+                            "text_3": "Sample Services:",
+                            "sub_items": [
+                                {
+                                    "item": "Written Policies and Procedures"
+                                },
+                                {
+                                    "item": "CCO Compliance Calendar®"
+                                },
+                                {
+                                    "item": "CCO Support®"
+                                }
+                            ],
+                            "link": {
+                                "$link": {
+                                    "title": "See Full List",
+                                    "url": "{{page:services}}#service3"
+                                }
+                            }
+                        },
+                        {
+                            "text": "Unique Scenarios",
+                            "text_2": "<p>Compliance with the SEC and State Regulatory Agencies may not always be definable and your need may be complicated. We can assist.</p>",
+                            "text_3": "Sample Services:",
+                            "sub_items": [
+                                {
+                                    "item": "Advisors with Hedge Funds"
+                                },
+                                {
+                                    "item": "SEC Form 13F Securities Reports"
+                                },
+                                {
+                                    "item": "IAR Continuing Education Assistance"
+                                }
+                            ],
+                            "link": {
+                                "$link": {
+                                    "title": "See Full List",
+                                    "url": "{{page:services}}#service4"
+                                }
+                            }
+                        }
+                    ],
+                    "text_3": "<p>If you don’t know where to start, we can help with that too. Just give us a call.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Custom Quote",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "section_secondary_2",
+                    "background_image": {
+                        "$img": "images/home-bg01.jpg",
+                        "alt": ""
+                    },
+                    "image": {
+                        "$img": "images/step1.svg",
+                        "alt": ""
+                    },
+                    "heading": "Speak with eAdvisor",
+                    "text": "<p>Share what you’re looking for and the level of assistance needed through an initial consultation.</p>",
+                    "image_2": {
+                        "$img": "images/step2.svg",
+                        "alt": ""
+                    },
+                    "heading_2": "Get a Custom Quote",
+                    "text_2": "<p>After we learn a little about your business, you’ll receive a list of applicable services and tools.</p>",
+                    "image_3": {
+                        "$img": "images/step3.svg",
+                        "alt": ""
+                    },
+                    "heading_3": "Simplify your Compliance",
+                    "text_3": "<p>As your compliance partner, our goal is to optimize your time so that you can focus on your clients.</p>",
+                    "heading_4": "Take the First Step",
+                    "link": {
+                        "$link": {
+                            "title": "Custom Quote",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "section_default_2",
+                    "text": "Simplify Compliance.",
+                    "text_2": "Maximize Time For",
+                    "text_3": "Clients.",
+                    "text_4": "Leverage eAdvisor’s deep knowledge of legalities and why those rules are in place to help prevent preventable trouble."
+                },
+                {
+                    "acf_fc_layout": "faqs",
+                    "heading": "Frequently Asked <em>Questions</em>",
+                    "items": [
+                        {
+                            "text": "How long does it take to set-up Maintenance Services?",
+                            "text_2": "<p>Anywhere from 60- to 90-days. Much of the time to set-up your Maintenance Service comes from the constraints of state and federal regulatory agencies as they review the Form ADV, comment on disclosures or suggest corrections be made, and process all the requested support documents to approve the application.</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Will it be difficult for me to breakaway from my broker/dealer and become an independent Registered Investment Advisor (RIA)?",
+                            "text_2": "<p>This is a loaded question, but it depends on your broker-dealer, existing FINRA regulations, whether you have a non-solicitation clause in your employment contract, and how you use client information when you leave one firm for another or to your own RIA. All these situations impact whether you have a smooth transition or deal with the possibility of litigation and/or regulatory penalties. In 2024, the Federal Trade Commission (FTC) banned the use of non-compete clauses for most employment contracts. The FTC felt that non-compete clauses in contracts harmed competition by reducing labor mobility and innovation. Whether this is a benefit to you or not is yet to be seen.</p> <p>“Broker Protocol” was established in 2004 as a formal set of standards to address breakaway Registered Representatives (RRs) moving from one broker- dealer to another or to an RIA platform. Some compliance consultants might recommend this as a formal path for a smooth breakaway, but we are on the fence. The question we wrestle with is, “Is the Broker Protocol a standard for accepted transition or a tool for the broker-dealer to sway clients away from you during the transition period?” You make the call. Keep this in mind, the idea behind the Broker Protocol was to minimize litigation for breakaway RRs; yet within resent years, two of the founding members (UBS and Morgan Stanley) exited the Broker Protocol and litigation is still happening.</p>"
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "I heard that the regulatory environment for Registered Investment Advisor’s (RIAs) can be burdensome. Can you help me navigate the compliance-related risks?",
+                            "text_2": "<p>Yes, we can help you with as little, or as much, compliance assistance and oversight that you would like. Our services are divided into the following groups:</p>",
+                            "sub_items": [
+                                {
+                                    "text": "<p>Maintenance Services – Maintenance Services are designed to help you maintain your existing registration with the SEC or with State Regulatory Agencies. This includes IARD Administration, Form ADV, and Form U-4 amendment filings, a checklist with instruction on your reports and financial documents to prepare. We also include sample cover letters and forms to submit to the SEC or State Regulatory Agency.</p>"
+                                },
+                                {
+                                    "text": "<p>Self-Governance Services – The SEC and State Regulatory Agencies require you to adopt policies and procedures designed to detect, prevent, and correct violations of those federal and state regulations that are relevant to the operation of your advisory practice. Self-Governance Services begin with standard Written Policies and Procedures Manual and our CCO Compliance Calendar, a do-it-yourself compliance review to be completed quarterly. The CCO Compliance Calendar consists of a Quarterly Compliance Guide &amp; Checklist and Best Practice Review forms with clear instructions for you to complete the tasks to support the policies adopted in your Policies and Procedures Manual.</p>"
+                                },
+                                {
+                                    "text": "<p>CCO Support – CCO Support services are directed to RIAs looking to hand-off some or most of your compliance duties. Under this arrangement, we will partner with you to develop a customized Written Policies and Procedures Manual and CCO Compliance Calendar. The level of our involvement to complete the Best Practice Reviews and offer instruction on any corrective measures is determined by you.</p>"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "Can you assist Registered Investment Advisor’s (RIAs) transition from State-registration to SEC-registration?",
+                            "text_2": "<p>Yes, we can assist with all RIA compliance matters.</p>"
+                        },
+                        {
+                            "text": "Can you help with administrative/disciplinary matters with my State Regulatory Agency or the SEC?",
+                            "text_2": "<p>If a State Regulatory Agency or the SEC indicates that findings were made during an exam that could result in disciplinary action, we can assist with responding to such agency and implement any corrective measures to bring you back into compliance.</p>"
+                        }
+                    ],
+                    "items_5": [
+                        {
+                            "text": "As I grow, do you have additional services or resources to help me handle ongoing compliance maintenance?",
+                            "text_2": "<p>We can handle all growth issues such as: state registrations, transition registrations to/from the SEC, Investment Advisor Representative registrations, complex compliance issues and disclosures, writing plain-English documents, agreements, Form 13F Reports, software recommendations, and on-going services through our CCO Compliance Calendar® and CCO Support® services. We are not limited by any state or federal regulation when it comes to serving Registered Investment Advisors. Our only limit is you.</p>"
+                        },
+                        {
+                            "text": "What specific areas of compliance do you specialize in? (e.g., SEC regulations, FINRA rules, GDPR?)",
+                            "text_2": "<p>Our focus is on state and federal regulations relating to Registered Investment Advisors. Specifically, the Investment Advisers Act of 1940, the “1940 Act,” and Title 17, Part 275 of the Code of Federal Regulations, the “1940 Act Rules.” In addition, all 50 States and U.S. Territories have adopted their own securities laws, referred to as “Blue Sky Laws,” as safeguards to protect their constituents from securities fraud and bad-faith actors. We deal with all State Regulatory Agencies and the SEC on a regular basis. All the services we offer are directed to assisting you comply with these regulations.</p>"
+                        },
+                        {
+                            "text": "How do you assess and manage compliance risks?",
+                            "text_2": "<p>The cornerstone of your advisory practice is to defend and uphold your fiduciary duty to your clients; all advisory activity is subject to and accountable to this duty. Section 206 of the 1940 Act, typically referred to as the “Antifraud Provisions,” binds your advisory practice to a duty of “care” and “loyalty” with regards to ALL the services you render.</p> <p>You owe each of your clients an affirmative duty of utmost good faith and full and fair disclosure of all material facts; and to hold in confidence that which a client has entrusted you by acting in good faith for that client’s sole benefit and interest with loyalty to those interests. Any variance from this duty, even if such variance might have been committed unintentionally, could potentially disadvantage a client and therefore an act of fraud and deceit.</p> <p>Your fiduciary duty demands you assess your compliance risks and adopt written policies and procedures that creates awareness of your business standards, expected ethical conduct by your supervised persons, and compliance obligations to then establish effective internal compliance controls designed to detect, prevent, and correct violations of those federal and state regulations that are relevant to the operation of our advisory practice.</p>"
+                        },
+                        {
+                            "text": "What steps do you take to understand our firm’s needs and develop a compliance program specifically tailored to those needs?",
+                            "text_2": "<p>We will have meetings to gather information from you to determine the services you want to offer. Are you a fee-based or fee-only advisor? Do you sell insurance? Do you have any affiliations with an accounting firm, insurance agency, or a broker-dealer? Do you manage a hedge fund? Other questions would be related to ownership structure, your fee schedule, disciplinary matters, and any conflicts of interest. These will be the beginning steps to put together all sections of the Form ADV to then prepare compliance forms and agreements and make registration with a State Regulatory Agency or the SEC.</p>"
+                        },
+                        {
+                            "text": "How responsive are you to urgent compliance issues or regulatory inquiries?",
+                            "text_2": "<p>We do our best to be immediately available to answer any compliance questions or regulatory issues related to examinations conducted by a State Regulatory Agency or the SEC.</p>"
+                        },
+                        {
+                            "text": "How familiar are you with the regulatory requirements that apply to our specific type of advisory practice (e.g., registered investment advisor, broker-dealer)?",
+                            "text_2": "<p>We have over 30-years’ experience dealing with investment advisor regulations and have delt with just about every situation you could experience as a Registered Investment Advisor. If we don’t have the answer right away, we know where to get it.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "section_default_3",
+                    "heading": "Testimonials",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/quote.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>When I first started as an independent RIA, I had no idea what my business needed to file. eAdvisor helped me through every step over the years, even as we became SEC registered.</p>",
+                            "heading": "Bob",
+                            "text_2": "Client for 30+ years"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/quote.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>I should’ve contacted eAdvisor sooner, I was waiting for six months for approval, but eAdvisor called and got it done in one day.</p>",
+                            "heading": "Susie",
+                            "text_2": "Client for 7+ years"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/quote.svg",
+                                "alt": ""
+                            },
+                            "text": "<p>As a lawyer, I find it very helpful to have eAdvisor advise on how to proceed with a case involving financial regulations, their knowledge was crucial to the success of my client’s case.</p>",
+                            "heading": "John",
+                            "text_2": "Lawyers and Lawyers Co."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "section_default_4",
+                    "background_image": {
+                        "$img": "images/home-bg02.jpg",
+                        "alt": ""
+                    },
+                    "text": "If you’re ready to explore what it means to have eAdvisor work one-on-one with you on compliance, we’re only a phone call away.",
+                    "link": {
+                        "$link": {
+                            "title": "Contact Us",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "404": {
+            "title": "Page Not Found",
+            "slug": "page-not-found",
+            "type": "page",
+            "excerpt": "The page you were looking for could not be found at eAdvisor.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "heading": "404",
+                    "heading_2": "Sorry, Page Not Found!",
+                    "text": "The page you were trying to view is not available.",
+                    "link": {
+                        "$link": {
+                            "title": "Return Home",
+                            "url": "{{page:index}}"
+                        }
+                    }
+                }
+            ]
+        },
+        "about": {
+            "title": "About",
+            "slug": "about",
+            "type": "page",
+            "excerpt": "Learn about eAdvisor and its compliance consulting for registered investment advisors.",
+            "hide_header": true,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "header",
+                    "link_url": "{{page:index}}",
+                    "image": {
+                        "$img": "images/logo.svg",
+                        "alt": ""
+                    },
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "About",
+                                    "url": "{{page:about}}"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Services",
+                                    "url": "{{page:services}}"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Contact",
+                                    "url": "{{page:contact}}"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "hero_3",
+                    "heading": "Your Personal<br />Compliance Expert",
+                    "heading_2": "eAdvisor Compliance, Inc.",
+                    "text": "Over 30 years of guiding investment advisors through regulatory oversight. We’re here to work directly with you as you grow your RIA.",
+                    "link": {
+                        "$link": {
+                            "title": "Contact Us",
+                            "url": "{{page:contact}}"
+                        }
+                    },
+                    "image": {
+                        "$img": "images/about-hero-icon01.svg",
+                        "alt": ""
+                    },
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/about-hero-icon02.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; bottom:100px; right:-150px; width:300px;",
+                            "uk_parallax": "y: 0,-400;"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/about-hero-icon02.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; bottom:-125px; left:60%; width:250px;",
+                            "uk_parallax": "y: 0,-300;"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro",
+                    "background_image": {
+                        "$img": "images/about-bg01.jpg",
+                        "alt": ""
+                    },
+                    "heading": "From SEC Registration to Regulatory Issues, eAdvisor Has Helped Advisors Through Almost Every Situation.",
+                    "text": "We work directly with RIAs at various levels to address a wide range of regulatory standards.",
+                    "cards": [
+                        {
+                            "data_reveal": "x:0;y:20;scale:1",
+                            "heading": "Turn-Key Solutions",
+                            "text": "<p>We provide compliance solutions that go beyond the basics. From advisor registration to self-governance, everything you need to keep your business ahead of the curve is right here.</p>",
+                            "css_class": "uk-width-auto",
+                            "image": {
+                                "$img": "images/about-icon01.svg",
+                                "alt": ""
+                            },
+                            "style": "width:125px;"
+                        },
+                        {
+                            "data_reveal": "x:0;y:40;scale:1",
+                            "heading": "One-On-One Consulting",
+                            "text": "<p>Your needs are unique, and we make sure to give them the attention they deserve. Our one-on-one consulting sessions allow us to focus on finding the right compliance solutions just for you.</p>",
+                            "css_class": "uk-width-1-3 uk-text-center",
+                            "image": {
+                                "$img": "images/about-icon02.svg",
+                                "alt": ""
+                            },
+                            "style": "height:115px;"
+                        }
+                    ],
+                    "heading_2": "Self-Governing Tools",
+                    "text_2": "<p>eAdvisor empowers you to take control of your compliance with cutting-edge self-governing tools. As you grow into an advisor who can independently manage regulatory needs, you’ll never be without eAdvisor’s support.</p>",
+                    "image": {
+                        "$img": "images/about-icon03.svg",
+                        "alt": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "section_secondary_3",
+                    "heading": "Behind the paperwork is a real person—ready to help you.",
+                    "heading_2": "Learn why Lance Started eAdvisor",
+                    "text": "<p>Lance MacKenzie started his career in 1990 as a Financial Examiner with the Florida Department of Financial Services (DFS) where he watched Investment Advisors emerge as a welcomed and greatly valued financial service to consumers. As the number of RIAs rapidly grew, he recognized a regulatory void that he could help fill. He founded eAdvisor (formerly Florida Securities Consulting Services, Inc.) in 1995 with the aim of supporting RIAs navigate the ever-changing maze of compliance.</p> <p>Today, Lance continues to examine state and federal regulations, learning the WHY behind changes and new compliance laws. The goal is to look at the big picture to find more effective and efficient regulatory solutions for advisors. After 30 years, his expertise proves to be an advantage to countless advisory practices.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Read More +",
+                            "url": "#"
+                        }
+                    },
+                    "image": {
+                        "$img": "images/lance.png",
+                        "alt": ""
+                    },
+                    "text_2": "Lance MacKenzie",
+                    "text_3": "Founder and CEO"
+                },
+                {
+                    "acf_fc_layout": "section_dark_2",
+                    "heading": "Our Goal: Make Your<br />Life Easier",
+                    "text": "At eAdvisor, these three guiding principles define our approach.",
+                    "image": {
+                        "$img": "images/about-step01.svg",
+                        "alt": ""
+                    },
+                    "heading_2": "Leverage Expertise",
+                    "text_2": "eAdvisor leads with expertise, consolidating over three decades of state and federal regulation experience into compliance solutions that work for you.",
+                    "image_2": {
+                        "$img": "images/about-step02.svg",
+                        "alt": ""
+                    },
+                    "heading_3": "Simplify The Process",
+                    "text_3": "Our goal is to provide turn-key solutions that take the guesswork out of your compliance journey. From initial registration to ongoing compliance, our tools are designed to make your life easier.",
+                    "image_3": {
+                        "$img": "images/about-step03.svg",
+                        "alt": ""
+                    },
+                    "heading_4": "Empower Advisors",
+                    "text_4": "We want to equip advisors to be able to navigate the compliance process. Our comprehensive array of growth-enabling business resources allow you to take control of your regulatory needs.",
+                    "heading_5": "Leverage eAdvisor’s expertise for your investment firm.",
+                    "link": {
+                        "$link": {
+                            "title": "Custom Quote",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "faqs",
+                    "heading": "Frequently Asked <em>Questions</em>",
+                    "items": [
+                        {
+                            "text": "How long does it take to set-up Maintenance Services?",
+                            "text_2": "<p>Anywhere from 60- to 90-days. Much of the time to set-up your Maintenance Service comes from the constraints of state and federal regulatory agencies as they review the Form ADV, comment on disclosures or suggest corrections be made, and process all the requested support documents to approve the application.</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Will it be difficult for me to breakaway from my broker/dealer and become an independent Registered Investment Advisor (RIA)?",
+                            "text_2": "<p>This is a loaded question, but it depends on your broker-dealer, existing FINRA regulations, whether you have a non-solicitation clause in your employment contract, and how you use client information when you leave one firm for another or to your own RIA. All these situations impact whether you have a smooth transition or deal with the possibility of litigation and/or regulatory penalties. In 2024, the Federal Trade Commission (FTC) banned the use of non-compete clauses for most employment contracts. The FTC felt that non-compete clauses in contracts harmed competition by reducing labor mobility and innovation. Whether this is a benefit to you or not is yet to be seen.</p> <p>“Broker Protocol” was established in 2004 as a formal set of standards to address breakaway Registered Representatives (RRs) moving from one broker- dealer to another or to an RIA platform. Some compliance consultants might recommend this as a formal path for a smooth breakaway, but we are on the fence. The question we wrestle with is, “Is the Broker Protocol a standard for accepted transition or a tool for the broker-dealer to sway clients away from you during the transition period?” You make the call. Keep this in mind, the idea behind the Broker Protocol was to minimize litigation for breakaway RRs; yet within resent years, two of the founding members (UBS and Morgan Stanley) exited the Broker Protocol and litigation is still happening.</p>"
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "I heard that the regulatory environment for Registered Investment Advisor’s (RIAs) can be burdensome. Can you help me navigate the compliance-related risks?",
+                            "text_2": "<p>Yes, we can help you with as little, or as much, compliance assistance and oversight that you would like. Our services are divided into the following groups:</p>",
+                            "sub_items": [
+                                {
+                                    "text": "<p>Maintenance Services – Maintenance Services are designed to help you maintain your existing registration with the SEC or with State Regulatory Agencies. This includes IARD Administration, Form ADV, and Form U-4 amendment filings, a checklist with instruction on your reports and financial documents to prepare. We also include sample cover letters and forms to submit to the SEC or State Regulatory Agency.</p>"
+                                },
+                                {
+                                    "text": "<p>Self-Governance Services – The SEC and State Regulatory Agencies require you to adopt policies and procedures designed to detect, prevent, and correct violations of those federal and state regulations that are relevant to the operation of your advisory practice. Self-Governance Services begin with standard Written Policies and Procedures Manual and our CCO Compliance Calendar, a do-it-yourself compliance review to be completed quarterly. The CCO Compliance Calendar consists of a Quarterly Compliance Guide &amp; Checklist and Best Practice Review forms with clear instructions for you to complete the tasks to support the policies adopted in your Policies and Procedures Manual.</p>"
+                                },
+                                {
+                                    "text": "<p>CCO Support – CCO Support services are directed to RIAs looking to hand-off some or most of your compliance duties. Under this arrangement, we will partner with you to develop a customized Written Policies and Procedures Manual and CCO Compliance Calendar. The level of our involvement to complete the Best Practice Reviews and offer instruction on any corrective measures is determined by you.</p>"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "Can you assist Registered Investment Advisor’s (RIAs) transition from State-registration to SEC-registration?",
+                            "text_2": "<p>Yes, we can assist with all RIA compliance matters.</p>"
+                        },
+                        {
+                            "text": "Can you help with administrative/disciplinary matters with my State Regulatory Agency or the SEC?",
+                            "text_2": "<p>If a State Regulatory Agency or the SEC indicates that findings were made during an exam that could result in disciplinary action, we can assist with responding to such agency and implement any corrective measures to bring you back into compliance.</p>"
+                        }
+                    ],
+                    "items_5": [
+                        {
+                            "text": "As I grow, do you have additional services or resources to help me handle ongoing compliance maintenance?",
+                            "text_2": "<p>We can handle all growth issues such as: state registrations, transition registrations to/from the SEC, Investment Advisor Representative registrations, complex compliance issues and disclosures, writing plain-English documents, agreements, Form 13F Reports, software recommendations, and on-going services through our CCO Compliance Calendar® and CCO Support® services. We are not limited by any state or federal regulation when it comes to serving Registered Investment Advisors. Our only limit is you.</p>"
+                        },
+                        {
+                            "text": "What specific areas of compliance do you specialize in? (e.g., SEC regulations, FINRA rules, GDPR?)",
+                            "text_2": "<p>Our focus is on state and federal regulations relating to Registered Investment Advisors. Specifically, the Investment Advisers Act of 1940, the “1940 Act,” and Title 17, Part 275 of the Code of Federal Regulations, the “1940 Act Rules.” In addition, all 50 States and U.S. Territories have adopted their own securities laws, referred to as “Blue Sky Laws,” as safeguards to protect their constituents from securities fraud and bad-faith actors. We deal with all State Regulatory Agencies and the SEC on a regular basis. All the services we offer are directed to assisting you comply with these regulations.</p>"
+                        },
+                        {
+                            "text": "How do you assess and manage compliance risks?",
+                            "text_2": "<p>The cornerstone of your advisory practice is to defend and uphold your fiduciary duty to your clients; all advisory activity is subject to and accountable to this duty. Section 206 of the 1940 Act, typically referred to as the “Antifraud Provisions,” binds your advisory practice to a duty of “care” and “loyalty” with regards to ALL the services you render.</p> <p>You owe each of your clients an affirmative duty of utmost good faith and full and fair disclosure of all material facts; and to hold in confidence that which a client has entrusted you by acting in good faith for that client’s sole benefit and interest with loyalty to those interests. Any variance from this duty, even if such variance might have been committed unintentionally, could potentially disadvantage a client and therefore an act of fraud and deceit.</p> <p>Your fiduciary duty demands you assess your compliance risks and adopt written policies and procedures that creates awareness of your business standards, expected ethical conduct by your supervised persons, and compliance obligations to then establish effective internal compliance controls designed to detect, prevent, and correct violations of those federal and state regulations that are relevant to the operation of our advisory practice.</p>"
+                        },
+                        {
+                            "text": "What steps do you take to understand our firm’s needs and develop a compliance program specifically tailored to those needs?",
+                            "text_2": "<p>We will have meetings to gather information from you to determine the services you want to offer. Are you a fee-based or fee-only advisor? Do you sell insurance? Do you have any affiliations with an accounting firm, insurance agency, or a broker-dealer? Do you manage a hedge fund? Other questions would be related to ownership structure, your fee schedule, disciplinary matters, and any conflicts of interest. These will be the beginning steps to put together all sections of the Form ADV to then prepare compliance forms and agreements and make registration with a State Regulatory Agency or the SEC.</p>"
+                        },
+                        {
+                            "text": "How responsive are you to urgent compliance issues or regulatory inquiries?",
+                            "text_2": "<p>We do our best to be immediately available to answer any compliance questions or regulatory issues related to examinations conducted by a State Regulatory Agency or the SEC.</p>"
+                        },
+                        {
+                            "text": "How familiar are you with the regulatory requirements that apply to our specific type of advisory practice (e.g., registered investment advisor, broker-dealer)?",
+                            "text_2": "<p>We have over 30-years’ experience dealing with investment advisor regulations and have delt with just about every situation you could experience as a Registered Investment Advisor. If we don’t have the answer right away, we know where to get it.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "contact": {
+            "title": "Contact Us",
+            "slug": "contact",
+            "type": "page",
+            "excerpt": "Contact eAdvisor to request a custom compliance quote.",
+            "hide_header": true,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "header_2",
+                    "link_url": "{{page:index}}",
+                    "image": {
+                        "$img": "images/logo.svg",
+                        "alt": ""
+                    },
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "About",
+                                    "url": "{{page:about}}"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Services",
+                                    "url": "{{page:services}}"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Contact",
+                                    "url": "{{page:contact}}"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "hero_4",
+                    "background_image": {
+                        "$img": "images/bg-contact.jpg",
+                        "alt": ""
+                    },
+                    "images": [
+                        {
+                            "image": {
+                                "$img": "images/contact-circle.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; top:50px; left:25px;",
+                            "uk_parallax": "y: 0,-400;"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/contact-arrow01.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; right:-100px; top:100px;",
+                            "uk_parallax": "x: 0,-100;"
+                        }
+                    ],
+                    "images_2": [
+                        {
+                            "image": {
+                                "$img": "images/contact-circle.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; top:150px; right:-200px;",
+                            "uk_parallax": "y: 0,-300;"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/contact-arrow02.svg",
+                                "alt": ""
+                            },
+                            "style": "position:absolute; left:-100px; bottom:50px;",
+                            "uk_parallax": "x: 0,100;"
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/contact-circle.svg",
+                        "alt": ""
+                    },
+                    "heading": "Get a Custom Quote",
+                    "heading_2": "RIA Compliance Officer",
+                    "text": "Whether you know where to start or not, we can help. Contact us today to learn how we can help your advisory practice."
+                },
+                {
+                    "acf_fc_layout": "intro_2",
+                    "background_image": {
+                        "$img": "images/about-bg01.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Let's Talk",
+                    "text": "Please let us know what questions you have and we’ll be happy to get back to you as quickly as possible with some answers.",
+                    "text_2": "Let eAdvisor simplify your compliance needs.",
+                    "heading_2": "Headquartered in Gainesville, FL",
+                    "heading_3": "Phone",
+                    "link": {
+                        "$link": {
+                            "title": "352-331-1100",
+                            "url": "tel:352-331-1100"
+                        }
+                    },
+                    "heading_4": "Email",
+                    "link_2": {
+                        "$link": {
+                            "title": "info@eadvisorcompliance.com",
+                            "url": "mailto:info@eadvisorcompliance.com"
+                        }
+                    },
+                    "text_3": "<p>Thanks for your submission we'll be in contact with you shortly.</p>"
+                }
+            ]
+        },
+        "privacy-policy": {
+            "title": "Privacy Policy",
+            "slug": "privacy-policy",
+            "type": "page",
+            "excerpt": "Read the eAdvisor privacy policy.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_5",
+                    "heading": "Who we are",
+                    "text": "<p>Our website address is: https://www.eadvisorcompliance.com/.</p>",
+                    "heading_2": "Comments",
+                    "text_2": "<p>When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor’s IP address and browser user agent string to help spam detection.</p> <p>An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.</p>",
+                    "heading_3": "Media",
+                    "text_3": "<p>If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.</p>",
+                    "heading_4": "Cookies",
+                    "text_4": "<p>If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.</p> <p>If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.</p> <p>When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select \"Remember Me\", your login will persist for two weeks. If you log out of your account, the login cookies will be removed.</p> <p>If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day.</p>",
+                    "heading_5": "Embedded content from other websites",
+                    "text_5": "<p>Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.</p> <p>These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.</p>",
+                    "heading_6": "Who we share your data with",
+                    "text_6": "<p>If you request a password reset, your IP address will be included in the reset email.</p>",
+                    "heading_7": "How long we retain your data",
+                    "text_7": "<p>If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.</p> <p>For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.</p>",
+                    "heading_8": "What rights you have over your data",
+                    "text_8": "<p>If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.</p>",
+                    "heading_9": "Where your data is sent",
+                    "text_9": "<p>Visitor comments may be checked through an automated spam detection service.</p>"
+                }
+            ]
+        },
+        "services": {
+            "title": "Services",
+            "slug": "services",
+            "type": "page",
+            "excerpt": "Compliance services for registered investment advisors from eAdvisor.",
+            "hide_header": true,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "header_3",
+                    "link_url": "{{page:index}}",
+                    "image": {
+                        "$img": "images/logo.svg",
+                        "alt": ""
+                    },
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "About",
+                                    "url": "{{page:about}}"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Services",
+                                    "url": "{{page:services}}"
+                                }
+                            }
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Contact",
+                                    "url": "{{page:contact}}"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "hero_6",
+                    "image": {
+                        "$img": "images/services-bg01.png",
+                        "alt": ""
+                    },
+                    "heading": "Our Services",
+                    "heading_2": "RIA Compliance Services",
+                    "link": {
+                        "$link": {
+                            "title": "Contact Us",
+                            "url": "{{page:contact}}"
+                        }
+                    },
+                    "items": [
+                        {
+                            "uk_slider_item": "previous",
+                            "image": {
+                                "$img": "images/service-arrow-left.svg",
+                                "alt": ""
+                            }
+                        },
+                        {
+                            "uk_slider_item": "next",
+                            "image": {
+                                "$img": "images/service-arrow-right.svg",
+                                "alt": ""
+                            }
+                        }
+                    ],
+                    "cards": [
+                        {
+                            "heading": "New Advisor Registration",
+                            "text": "Give your business the best possible start (or transition) by leveraging our solutions to handle the set-up of your advisory practice from beginning to end.",
+                            "link": {
+                                "$link": {
+                                    "title": "Jump To Section",
+                                    "url": "#service1"
+                                }
+                            }
+                        },
+                        {
+                            "heading": "Maintenance Services",
+                            "text": "Regular reviews of your regulatory documents for accurate disclosure, encourages vigorous clear communications with clients, minimizes actual and potential conflicts, and prevents violations of federal and state regulations.",
+                            "link": {
+                                "$link": {
+                                    "title": "Jump To Section",
+                                    "url": "#service2"
+                                }
+                            }
+                        },
+                        {
+                            "heading": "Self-Governance Services",
+                            "text": "Failure of an Investment Advisor to establish effective self-governance practices to defend and uphold their fiduciary duty reflects indifference, increases the potential for fraud and misconduct, potentially damages their reputation, and puts their clientele at risk.",
+                            "link": {
+                                "$link": {
+                                    "title": "Jump To Section",
+                                    "url": "#service3"
+                                }
+                            }
+                        },
+                        {
+                            "heading": "Unique Scenarios",
+                            "text": "Compliance with the SEC and State Regulatory Agencies may not always be definable and your need may be complicated. We can assist.",
+                            "link": {
+                                "$link": {
+                                    "title": "Jump To Section",
+                                    "url": "#service4"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro_3",
+                    "background_image": {
+                        "$img": "images/about-bg01.jpg",
+                        "alt": ""
+                    },
+                    "heading": "What We Do",
+                    "text": "We Aim To Save You Time<br />and Money",
+                    "text_2": "<strong>eAdvisor Compliance</strong> provides full-service compliance solutions to Investment Advisors needing assistance with the regulatory demands imposed by federal regulation and state “blue-sky” laws. Our compliance solutions are sound, regulatory tested and developed from years of experience.",
+                    "text_3": "Time is valuable, and time wasted wading through state and federal securities regulations to determine what is required to provide Investment Advisory services can be costly.",
+                    "text_4": "Our experience working with regulatory agencies gives us the edge to get things done quickly – and get things done right the first time!"
+                },
+                {
+                    "acf_fc_layout": "section_secondary_4",
+                    "background_image": {
+                        "$img": "images/home-bg01.jpg",
+                        "alt": ""
+                    },
+                    "text": "Less back and forth.",
+                    "image": {
+                        "$img": "images/services-words01.svg",
+                        "alt": ""
+                    },
+                    "items": [
+                        {
+                            "animation": "cls: uk-animation-slide-bottom-small; delay: 500;",
+                            "text": "<strong>Simplifying the initial start up process</strong> by preparing the registration package, problem solving, and assisting Investment Advisors in narrowing their scoop of business to meet current demand."
+                        },
+                        {
+                            "animation": "cls: uk-animation-slide-bottom-small; delay: 750;",
+                            "text": "<strong>Providing preventative cutting-edge solutions</strong> for Investment Advisors to maintain proper compliance with self regulatory organizations, and state and federal regulatory agencies."
+                        }
+                    ],
+                    "text_2": "<strong>Developing and maintaining proper regulatory documents;</strong> which include among other things: disclosure forms, agreements, and compliance manuals & procedures."
+                },
+                {
+                    "acf_fc_layout": "service_1",
+                    "heading": "New Advisor Registration",
+                    "items": [
+                        {
+                            "text": "Description",
+                            "text_2": "<p>We manage the complete setup of your advisory practice from regulatory document creation to final registration with the appropriate agency, whether it’s a State Regulatory Agency or the SEC. </p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Questions We Can Help Answer",
+                            "sub_items": [
+                                {
+                                    "item": "What are the exam qualifications to be an Investment Adviser Representative (“IAR”)?"
+                                },
+                                {
+                                    "item": "What makes an adviser need to be registered as a Registered Investment Adviser (“RIA”)?"
+                                },
+                                {
+                                    "item": "Does the firm need to maintain a minimum net capital?"
+                                },
+                                {
+                                    "item": "What does it mean to be a fiduciary?"
+                                },
+                                {
+                                    "item": "What are the fees to register?"
+                                },
+                                {
+                                    "item": "When do I register with the State Regulatory Agency?"
+                                },
+                                {
+                                    "item": "When do I register with the SEC?"
+                                },
+                                {
+                                    "item": "How am I compensated for my services?"
+                                },
+                                {
+                                    "item": "How do I bill my fees?"
+                                },
+                                {
+                                    "item": "Can I be dually registered with a broker/dealer and also registered with my own RIA?"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "IARD Access",
+                            "text_2": "<p>To register with any State Regulatory Agency or the SEC, we will facilitate access to the Investment Adviser Registration Depository (IARD) and assign a Super Account Administrator to manage the system. The IARD is a cloud-based electronic filing system that collects and maintains registration, reports and disclosure information for Investment Advisors on Form ADV and ADV-W.</p>"
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "Firm Registration and Brochure",
+                            "sub_items": [
+                                {
+                                    "item": "Prepare Form ADV Parts 1A and 1B (for State Investment Advisors) and related schedules."
+                                },
+                                {
+                                    "item": "Design a clear, plain English Firm Brochure (Form ADV: Part 2A) detailing services, fees, compensation, termination, conflicts of interest and risks."
+                                },
+                                {
+                                    "item": "Develop a required Brochure Supplement (Form ADV: Part 2B) for each individual giving investment advice, including their qualifications, experience and disclosures."
+                                }
+                            ]
+                        }
+                    ],
+                    "items_5": [
+                        {
+                            "text": "Create Client Relationship Summary (Form CRS)",
+                            "text_2": "<p><strong>SEC Firms Only.</strong> Create a Form CRS as a conversation starter to encourage customers to ask questions about your advisory practice. It answers general questions about services, fees and potential disciplinary events. The Client Relationship Summary should not replace the Firm Brochure but instead, give an overview of your advisory and encourage discussion.</p>"
+                        },
+                        {
+                            "text": "Investment Advisor Representative Registration",
+                            "text_2": "<p>Prepare Form U-4 for each associated person the Investment Advisor wants to license to give investment advice. It should include their place of residence, exam qualifications, employment history, outside business activities, and disciplinary history. This information is provided by the associated person to file with the State Regulatory Agency.</p>"
+                        },
+                        {
+                            "text": "Agreements",
+                            "text_2": "<p>Draft Investment Advisory and Financial Planning Agreements to work in harmony with the designed Firm Brochure.</p>"
+                        },
+                        {
+                            "text": "Written Policy and Procedures Manual",
+                            "text_2": "<p>Investment Advisory firms have a fiduciary duty to protect client interests. We will develop a manual outlining compliance policies and procedures relevant to the operation of your advisory practice; and, establish effective internal compliance controls designed to detect, prevent, and correct violations.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "service_2",
+                    "heading": "Maintenance Services",
+                    "text": "Maintenance the process of preserving something and keeping in good condition and working order.",
+                    "items": [
+                        {
+                            "text": "Description",
+                            "text_2": "<p>Maintaining an efficiently run advisory practice begins when you are approved as an Investment Advisor. The Form ADV is a living, breathing document, that must always reflect the current status of your advisory practice. Failure to file timely reports with your State Regulatory Agency, the SEC or provide notice to your clients of changes is a violation of your fiduciary duty to provide full and fair disclosure preventing such regulatory agencies and clients to make informed decisions about your practice.</p> <p>Reporting services are structured to help you maintain registration for your existing Investment Advisory practice with the SEC or with a State Regulatory Agency.</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Questions We Can Help Answer",
+                            "sub_items": [
+                                {
+                                    "item": "How often should the Form ADV be reviewed and updated?"
+                                },
+                                {
+                                    "item": "Does every State Regulatory Agency require financial statements to be filed?"
+                                },
+                                {
+                                    "item": "Does every State have a net capital requirement?"
+                                },
+                                {
+                                    "item": "What is Custody and how do I comply with the Custody Rule?"
+                                },
+                                {
+                                    "item": "When does a Form U-4 need to be filed and how often should it be updated?"
+                                },
+                                {
+                                    "item": "How does the CCO Calendar help me with my advisory practice?"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "IARD Administration",
+                            "text_2": "<p>After the Investment Advisor accesses the IARD system, we will handle Form ADV and Form U-4 filings. These are required to be made under your annual reporting requirements. Material changes to your advisory business and/or expansion-related needs are not included with this service.</p>"
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "Compliance Assistance",
+                            "text_2": "<p>We are available at any time to answer your questions regarding compliance with the SEC, State Regulatory Agency or with general questions relating to compliance obligations you might face when adding a service, expanding/growing or moving.</p>"
+                        },
+                        {
+                            "text": "Notices",
+                            "text_2": "<p>We will inform the Investment Advisor of any new or pending regulations impacting your advisory practice.</p>"
+                        },
+                        {
+                            "text": "Annual Report Checklist",
+                            "text_2": "<p>We developed a proprietary Annual Report Checklist for federally-registered Investment Advisors and an Annual Report Checklist unique to the State-registered Investment Advisor and their home state. The Annual Report Checklist provides clear instructions of what must be reported to the SEC and/or State Regulatory Agency and a due date for when the report filings are to be made.</p>"
+                        },
+                        {
+                            "text": "Annual ADV Review Questionnaire",
+                            "text_2": "<p>This proprietary questionnaire has a series of comprehensive questions for your Investment Advisory firm’s Chief Compliance Officer to answer, complete detailed information and gather report information so an amendment filing can be made to Form ADV.</p>"
+                        },
+                        {
+                            "text": "Annual Reporting Documents",
+                            "text_2": "<p>Each State Regulatory Agency has reporting requirements to be filed directly with their department (i.e., financial statements, net capital computations, bond reporting requirements, etc.). We prepared instructions and reporting documents for you to mail to that State Regulatory Agency or file with their cloud-based system.</p>"
+                        },
+                        {
+                            "text": "Sample Documents",
+                            "text_2": "<p>Your Investment Advisory firm must notify existing clients about the required documents. We have created correspondence for you to use for this communication.</p>"
+                        },
+                        {
+                            "text": "Registration Renewals",
+                            "text_2": "<p>We will assist the Investment Advisor with processing their annual renewal payments through the IARD System with State Regulatory Agencies.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "service_3",
+                    "heading": "Self-Governance Services",
+                    "text": "Self-governance is the ability to control oneself in accordance with the rule of law, and to maintain autonomy without intervention from an external force.",
+                    "items": [
+                        {
+                            "text": "Description",
+                            "text_2": "<p>When it comes to advisory regulations, whether federal or state, self-governance is the ability of an Investment Advisor to uphold their fiduciary duty of care and loyalty and to always act in their clients’ best interest. Failure to implement a self-governance strategy opens the door for administrative action and enforcement.</p> <p>We have developed compliance tools to assist with your responsibility to self-govern. These tools are designed to detect, prevent, and correct violations of those federal and state regulations that are relevant to the operation of your advisory practice. </p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Questions We Can Help Answer",
+                            "sub_items": [
+                                {
+                                    "item": "When does an RIA firm need to register in another State?"
+                                },
+                                {
+                                    "item": "What are the filing requirements for an RIA to be registered in a State other than their home State?"
+                                },
+                                {
+                                    "item": "Is there a national de-minimus exemption for IARs to do business in a State they are not licensed?"
+                                },
+                                {
+                                    "item": "When does an RIA register with the SEC?"
+                                },
+                                {
+                                    "item": "How much does it cost to be registered with the SEC?"
+                                },
+                                {
+                                    "item": "How much does it cost to be registered with a State Regulatory Agency?"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "Written Policies and Procedures",
+                            "text_2": "<p>We will develop a written policies and procedures manual to outline your business standards, ethical conduct, and compliance obligations. This manual will be periodically tested for accuracy and updated as needed. Any violations will be corrected to protect your fiduciary duty to clients. We’ll also provide a compliance report summarizing reviews, findings, and corrective actions. You can choose between adopting a standard manual or a custom one based on your service needs.</p>"
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "CCO Compliance Calendar®",
+                            "text_2": "<p>The Compliance Calendar® is the system by which the Chief Compliance Officer (CCO) tests policies adopted by the Investment Advisor in their procedures manual. The CCO Compliance Calendar® assists the CCO with performing their compliance oversight for the Investment Advisor to meet their regulatory obligations and be audit-ready when the SEC or State Regulatory Agency conducts an exam. The CCO Compliance Calendar® consists of Quarterly Compliance Guide & Checklists® and Best Practice Reviews® offering instruction on the task to be completed. The CCO Compliance Calendar® can be Do-It-Yourself (DIY) Compliance where you perform the Best Practice Reviews® and/or include some level of CCO Support®.</p>"
+                        },
+                        {
+                            "text": "CCO Support®",
+                            "text_2": "<p>CCO Support® is a hands-on service assisting the CCOs in performing their duty to maintain, at all times, a compliant advisory practice. CCO Support® services can incorporate various compliance issues the Investment Advisor may need; however, the intended purpose is to partner with the Investment Advisor and help with performing the Best Practice Reviews® as directed by CCO Compliance Calendar® and modify the written policies and procedures manual as needed.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "services_4",
+                    "heading": "Unique Scenarios",
+                    "items": [
+                        {
+                            "text": "Description",
+                            "text_2": "<p>Compliance with the SEC and State Regulatory Agencies may not always be definable and your need may be complicated. We are here to answer your questions and bring in legal counsel or other consultants as necessary.</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Questions We Can Help Answer",
+                            "sub_items": [
+                                {
+                                    "item": "What records will the SEC or State Regulatory Agency request the RIA produce during an exam?"
+                                },
+                                {
+                                    "item": "Will a finding during an examination by the SEC or a State Regulatory Agency result in an administrative action?"
+                                },
+                                {
+                                    "item": "What happens if the RIA or IAR has an administrative action?"
+                                },
+                                {
+                                    "item": "Can an RIA or IAR be fined for a violation found during an examination?"
+                                },
+                                {
+                                    "item": "What are the general protocols for examination by the SEC or a State Regulatory Agency?"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "Examination Findings",
+                            "text_2": "<p>We will address the findings made by the SEC and/or State Regulatory Agency and prepare the necessary response.</p>"
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "Administrative Actions",
+                            "text_2": "<p>Before hiring legal counsel, we may be able to assist with preparing the response and give guidance on the regulatory fine (especially with Florida-based, state-registered Investment Advisors).</p>"
+                        },
+                        {
+                            "text": "Disciplinary Disclosures",
+                            "text_2": "<p>Depending on the disciplinary event, a Disciplinary Reporting Page (DRP) must be prepared for Form ADV and/or Form U-4, and plain-English disclosure written in the Firm Brochure (Form ADV: Part 2A) and/or the Brochure Supplement (Form ADV: Part 2B).</p>"
+                        }
+                    ],
+                    "items_5": [
+                        {
+                            "text": "Advisors with Hedge Funds",
+                            "text_2": "<p>We don’t prepare the Private Offering Memorandums or other Reg. D offering documents, but we do handle Form ADV filing related to Hedge Funds and preparing the necessary disclosures for the Firm Brochure.</p>"
+                        }
+                    ],
+                    "items_6": [
+                        {
+                            "text": "SEC Form 13F Securities Reports",
+                            "text_2": "<p>Investment Advisors with investment discretion over $100 million or more in Section 13(f) securities must prepare Form 13F holding reports within 45 days of the end of a calendar quarter. Section 13(f) securities generally include equity securities that trade on an exchange (including NASDAQ), certain equity options and warrants.</p>"
+                        },
+                        {
+                            "text": "SEC Form 13H Identification",
+                            "text_2": "<p>Investment Advisors who trade NMS securities must identify themselves as Large Traders with the SEC by filing Form 13H if their transactions reach or exceed 2 million shares or $20 million in a single day, or 20 million shares or $200 million in a month.</p>"
+                        },
+                        {
+                            "text": "IAR Continuing Education",
+                            "text_2": "<p>We do not offer continuing education classes but assist the Investment Advisors with their options and ensure their Investment Advisor Representatives (IARs) are taking the required continuing education coursework each year.</p>"
+                        }
+                    ],
+                    "heading_2": "Leverage eAdvisor’s expertise for your investment firm.",
+                    "link": {
+                        "$link": {
+                            "title": "Custom Quote",
+                            "url": "{{page:contact}}"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "faqs",
+                    "heading": "Frequently Asked <em>Questions</em>",
+                    "items": [
+                        {
+                            "text": "How long does it take to set-up Maintenance Services?",
+                            "text_2": "<p>Anywhere from 60- to 90-days. Much of the time to set-up your Maintenance Service comes from the constraints of state and federal regulatory agencies as they review the Form ADV, comment on disclosures or suggest corrections be made, and process all the requested support documents to approve the application.</p>"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Will it be difficult for me to breakaway from my broker/dealer and become an independent Registered Investment Advisor (RIA)?",
+                            "text_2": "<p>This is a loaded question, but it depends on your broker-dealer, existing FINRA regulations, whether you have a non-solicitation clause in your employment contract, and how you use client information when you leave one firm for another or to your own RIA. All these situations impact whether you have a smooth transition or deal with the possibility of litigation and/or regulatory penalties. In 2024, the Federal Trade Commission (FTC) banned the use of non-compete clauses for most employment contracts. The FTC felt that non-compete clauses in contracts harmed competition by reducing labor mobility and innovation. Whether this is a benefit to you or not is yet to be seen.</p> <p>“Broker Protocol” was established in 2004 as a formal set of standards to address breakaway Registered Representatives (RRs) moving from one broker- dealer to another or to an RIA platform. Some compliance consultants might recommend this as a formal path for a smooth breakaway, but we are on the fence. The question we wrestle with is, “Is the Broker Protocol a standard for accepted transition or a tool for the broker-dealer to sway clients away from you during the transition period?” You make the call. Keep this in mind, the idea behind the Broker Protocol was to minimize litigation for breakaway RRs; yet within resent years, two of the founding members (UBS and Morgan Stanley) exited the Broker Protocol and litigation is still happening.</p>"
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "text": "I heard that the regulatory environment for Registered Investment Advisor’s (RIAs) can be burdensome. Can you help me navigate the compliance-related risks?",
+                            "text_2": "<p>Yes, we can help you with as little, or as much, compliance assistance and oversight that you would like. Our services are divided into the following groups:</p>",
+                            "sub_items": [
+                                {
+                                    "text": "<p>Maintenance Services – Maintenance Services are designed to help you maintain your existing registration with the SEC or with State Regulatory Agencies. This includes IARD Administration, Form ADV, and Form U-4 amendment filings, a checklist with instruction on your reports and financial documents to prepare. We also include sample cover letters and forms to submit to the SEC or State Regulatory Agency.</p>"
+                                },
+                                {
+                                    "text": "<p>Self-Governance Services – The SEC and State Regulatory Agencies require you to adopt policies and procedures designed to detect, prevent, and correct violations of those federal and state regulations that are relevant to the operation of your advisory practice. Self-Governance Services begin with standard Written Policies and Procedures Manual and our CCO Compliance Calendar, a do-it-yourself compliance review to be completed quarterly. The CCO Compliance Calendar consists of a Quarterly Compliance Guide &amp; Checklist and Best Practice Review forms with clear instructions for you to complete the tasks to support the policies adopted in your Policies and Procedures Manual.</p>"
+                                },
+                                {
+                                    "text": "<p>CCO Support – CCO Support services are directed to RIAs looking to hand-off some or most of your compliance duties. Under this arrangement, we will partner with you to develop a customized Written Policies and Procedures Manual and CCO Compliance Calendar. The level of our involvement to complete the Best Practice Reviews and offer instruction on any corrective measures is determined by you.</p>"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "text": "Can you assist Registered Investment Advisor’s (RIAs) transition from State-registration to SEC-registration?",
+                            "text_2": "<p>Yes, we can assist with all RIA compliance matters.</p>"
+                        },
+                        {
+                            "text": "Can you help with administrative/disciplinary matters with my State Regulatory Agency or the SEC?",
+                            "text_2": "<p>If a State Regulatory Agency or the SEC indicates that findings were made during an exam that could result in disciplinary action, we can assist with responding to such agency and implement any corrective measures to bring you back into compliance.</p>"
+                        }
+                    ],
+                    "items_5": [
+                        {
+                            "text": "As I grow, do you have additional services or resources to help me handle ongoing compliance maintenance?",
+                            "text_2": "<p>We can handle all growth issues such as: state registrations, transition registrations to/from the SEC, Investment Advisor Representative registrations, complex compliance issues and disclosures, writing plain-English documents, agreements, Form 13F Reports, software recommendations, and on-going services through our CCO Compliance Calendar® and CCO Support® services. We are not limited by any state or federal regulation when it comes to serving Registered Investment Advisors. Our only limit is you.</p>"
+                        },
+                        {
+                            "text": "What specific areas of compliance do you specialize in? (e.g., SEC regulations, FINRA rules, GDPR?)",
+                            "text_2": "<p>Our focus is on state and federal regulations relating to Registered Investment Advisors. Specifically, the Investment Advisers Act of 1940, the “1940 Act,” and Title 17, Part 275 of the Code of Federal Regulations, the “1940 Act Rules.” In addition, all 50 States and U.S. Territories have adopted their own securities laws, referred to as “Blue Sky Laws,” as safeguards to protect their constituents from securities fraud and bad-faith actors. We deal with all State Regulatory Agencies and the SEC on a regular basis. All the services we offer are directed to assisting you comply with these regulations.</p>"
+                        },
+                        {
+                            "text": "How do you assess and manage compliance risks?",
+                            "text_2": "<p>The cornerstone of your advisory practice is to defend and uphold your fiduciary duty to your clients; all advisory activity is subject to and accountable to this duty. Section 206 of the 1940 Act, typically referred to as the “Antifraud Provisions,” binds your advisory practice to a duty of “care” and “loyalty” with regards to ALL the services you render.</p> <p>You owe each of your clients an affirmative duty of utmost good faith and full and fair disclosure of all material facts; and to hold in confidence that which a client has entrusted you by acting in good faith for that client’s sole benefit and interest with loyalty to those interests. Any variance from this duty, even if such variance might have been committed unintentionally, could potentially disadvantage a client and therefore an act of fraud and deceit.</p> <p>Your fiduciary duty demands you assess your compliance risks and adopt written policies and procedures that creates awareness of your business standards, expected ethical conduct by your supervised persons, and compliance obligations to then establish effective internal compliance controls designed to detect, prevent, and correct violations of those federal and state regulations that are relevant to the operation of our advisory practice.</p>"
+                        },
+                        {
+                            "text": "What steps do you take to understand our firm’s needs and develop a compliance program specifically tailored to those needs?",
+                            "text_2": "<p>We will have meetings to gather information from you to determine the services you want to offer. Are you a fee-based or fee-only advisor? Do you sell insurance? Do you have any affiliations with an accounting firm, insurance agency, or a broker-dealer? Do you manage a hedge fund? Other questions would be related to ownership structure, your fee schedule, disciplinary matters, and any conflicts of interest. These will be the beginning steps to put together all sections of the Form ADV to then prepare compliance forms and agreements and make registration with a State Regulatory Agency or the SEC.</p>"
+                        },
+                        {
+                            "text": "How responsive are you to urgent compliance issues or regulatory inquiries?",
+                            "text_2": "<p>We do our best to be immediately available to answer any compliance questions or regulatory issues related to examinations conducted by a State Regulatory Agency or the SEC.</p>"
+                        },
+                        {
+                            "text": "How familiar are you with the regulatory requirements that apply to our specific type of advisory practice (e.g., registered investment advisor, broker-dealer)?",
+                            "text_2": "<p>We have over 30-years’ experience dealing with investment advisor regulations and have delt with just about every situation you could experience as a Registered Investment Advisor. If we don’t have the answer right away, we know where to get it.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

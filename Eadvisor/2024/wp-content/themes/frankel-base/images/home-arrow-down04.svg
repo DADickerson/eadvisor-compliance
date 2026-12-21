@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.382" height="183.165" viewBox="0 0 331.382 183.165">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_581" data-name="Rectangle 581" width="26.129" height="32.493" fill="#acf6e4"/>
+    </clipPath>
+  </defs>
+  <g id="Group_563" data-name="Group 563" transform="translate(-794.31 -5728)">
+    <g id="Group_318" data-name="Group 318" transform="translate(794.31 5728)">
+      <g id="Group_561" data-name="Group 561">
+        <path id="Path_140" data-name="Path 140" d="M161.7,160.919V114.46c0-7.914-5-14.365-11.241-14.491l-137.72-2.8C6.5,97.046,1.5,90.6,1.5,82.683c0-8,5.115-14.493,11.424-14.493H318.457c6.31,0,11.425-6.488,11.425-14.493V49c0-8-5.115-14.493-11.425-14.493H12.924C6.615,34.505,1.5,28.017,1.5,20.013V0" fill="none" stroke="#acf6e4" stroke-miterlimit="10" stroke-width="3"/>
+      </g>
+    </g>
+    <g id="Group_562" data-name="Group 562" transform="translate(978.707 5900.122) rotate(155)">
+      <g id="Group_528" data-name="Group 528" transform="translate(0 0)" clip-path="url(#clip-path)">
+        <path id="Path_234" data-name="Path 234" d="M26.129,32.493,15.7,21.155,0,19.308C8.754,13.519,18.356,7.2,25.777,0c-.825,10.319-.268,22.174.352,32.493" transform="translate(0 0)" fill="#acf6e4"/>
+      </g>
+    </g>
+  </g>
+</svg>

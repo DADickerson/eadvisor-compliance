@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.679" height="134.678" viewBox="0 0 134.679 134.678">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_1" data-name="Path 1" d="M42.394,0V42.394H0v49.89H42.394v42.394h49.89V92.284h42.394V42.394H92.284V0Z" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_209" data-name="Group 209" transform="translate(134.679) rotate(90)">
+    <g id="Group_2" data-name="Group 2" transform="translate(0 0)">
+      <g id="Group_1" data-name="Group 1" clip-path="url(#clip-path)">
+        <rect id="Rectangle_3" data-name="Rectangle 3" width="199.685" height="3.719" transform="matrix(0.707, -0.707, 0.707, 0.707, -105.839, 41.052)" fill="#acf6e4"/>
+        <rect id="Rectangle_4" data-name="Rectangle 4" width="199.685" height="3.644" transform="matrix(0.707, -0.707, 0.707, 0.707, -101.632, 45.259)" fill="#acf6e4"/>
+        <rect id="Rectangle_5" data-name="Rectangle 5" width="199.685" height="3.569" transform="matrix(0.707, -0.707, 0.707, 0.707, -97.426, 49.465)" fill="#acf6e4"/>
+        <rect id="Rectangle_6" data-name="Rectangle 6" width="199.685" height="3.494" transform="matrix(0.707, -0.707, 0.707, 0.707, -93.219, 53.671)" fill="#acf6e4"/>
+        <rect id="Rectangle_7" data-name="Rectangle 7" width="199.685" height="3.419" transform="translate(-89.013 57.878) rotate(-45)" fill="#acf6e4"/>
+        <rect id="Rectangle_8" data-name="Rectangle 8" width="199.685" height="3.344" transform="translate(-84.806 62.084) rotate(-45)" fill="#acf6e4"/>
+        <rect id="Rectangle_9" data-name="Rectangle 9" width="199.685" height="3.269" transform="translate(-80.6 66.291) rotate(-45)" fill="#acf6e4"/>
+        <rect id="Rectangle_10" data-name="Rectangle 10" width="199.685" height="3.194" transform="translate(-76.393 70.497) rotate(-45)" fill="#acf6e4"/>
+        <rect id="Rectangle_11" data-name="Rectangle 11" width="199.685" height="3.119" transform="translate(-72.187 74.704) rotate(-45)" fill="#acf6e4"/>
+        <rect id="Rectangle_12" data-name="Rectangle 12" width="199.685" height="3.044" transform="matrix(0.707, -0.707, 0.707, 0.707, -67.981, 78.91)" fill="#acf6e4"/>
+        <rect id="Rectangle_13" data-name="Rectangle 13" width="199.685" height="2.969" transform="matrix(0.707, -0.707, 0.707, 0.707, -63.774, 83.117)" fill="#acf6e4"/>
+        <rect id="Rectangle_14" data-name="Rectangle 14" width="199.685" height="2.894" transform="translate(-59.568 87.323) rotate(-45)" fill="#acf6e4"/>
+        <rect id="Rectangle_15" data-name="Rectangle 15" width="199.685" height="2.819" transform="translate(-55.361 91.529) rotate(-45)" fill="#acf6e4"/>
+      </g>
+    </g>
+    <path id="Path_2" data-name="Path 2" d="M2.186,42.394,0,44.581v3.881l6.067-6.067ZM44.581,0,42.394,2.187V6.068L48.462,0Z" transform="translate(0)" fill="#acf6e4"/>
+    <path id="Path_3" data-name="Path 3" d="M10.6,42.394,0,52.993v3.775L14.374,42.394ZM52.994,0l-10.6,10.6v3.775L56.769,0Z" fill="#acf6e4"/>
+    <path id="Path_4" data-name="Path 4" d="M19.012,42.394,0,61.406v3.669L22.681,42.394ZM61.407,0,42.394,19.013v3.669L65.076,0Z" transform="translate(0)" fill="#acf6e4"/>
+    <path id="Path_5" data-name="Path 5" d="M27.425,42.394,0,69.819v3.563L30.988,42.394ZM69.819,0,42.394,27.425v3.563L73.382,0Z" transform="translate(0)" fill="#acf6e4"/>
+    <path id="Path_6" data-name="Path 6" d="M35.838,42.394,0,78.232v3.457L39.295,42.394ZM78.232,0,42.394,35.838V39.3L81.689,0Z" transform="translate(0)" fill="#acf6e4"/>
+    <path id="Path_7" data-name="Path 7" d="M86.645,0,0,86.645V90L90,0Z" transform="translate(0 0)" fill="#acf6e4"/>
+    <path id="Path_8" data-name="Path 8" d="M0,89.511H3.245L89.511,3.245V0Z" transform="translate(2.774 2.774)" fill="#acf6e4"/>
+    <path id="Path_9" data-name="Path 9" d="M0,81.1H3.139L81.1,3.139V0Z" transform="translate(11.187 11.187)" fill="#acf6e4"/>
+    <path id="Path_10" data-name="Path 10" d="M0,72.685H3.033L72.685,3.033V0Z" transform="translate(19.599 19.599)" fill="#acf6e4"/>
+    <path id="Path_11" data-name="Path 11" d="M0,64.272H2.927L64.272,2.927V0Z" transform="translate(28.012 28.013)" fill="#acf6e4"/>
+    <path id="Path_12" data-name="Path 12" d="M0,55.859H2.821L55.859,2.821V0Z" transform="translate(36.425 36.425)" fill="#acf6e4"/>
+    <path id="Path_13" data-name="Path 13" d="M52.334,0,0,52.334v2.715L55.049,0Z" transform="translate(42.394 42.394)" fill="#acf6e4"/>
+    <path id="Path_14" data-name="Path 14" d="M60.747,0,0,60.747v2.609L63.356,0Z" transform="translate(42.394 42.394)" fill="#acf6e4"/>
+    <path id="Path_15" data-name="Path 15" d="M69.16,0,0,69.16v2.5L71.663,0Z" transform="translate(42.394 42.394)" fill="#acf6e4"/>
+    <path id="Path_16" data-name="Path 16" d="M77.573,0,0,77.573v2.4L79.97,0Z" transform="translate(42.394 42.394)" fill="#acf6e4"/>
+    <path id="Path_17" data-name="Path 17" d="M85.986,0,0,85.986v2.29L88.276,0Z" transform="translate(42.394 42.394)" fill="#acf6e4"/>
+    <path id="Path_18" data-name="Path 18" d="M0,90.17H2.184L90.17,2.184V0Z" transform="translate(44.508 44.509)" fill="#acf6e4"/>
+    <path id="Path_19" data-name="Path 19" d="M0,81.757H2.078L39.363,44.473V42.394ZM42.394,39.363h2.078L81.757,2.078V0Z" transform="translate(52.921 52.922)" fill="#acf6e4"/>
+    <path id="Path_20" data-name="Path 20" d="M0,73.344H1.972L30.95,44.367V42.394ZM42.394,30.95h1.972L73.344,1.972V0Z" transform="translate(61.334 61.335)" fill="#acf6e4"/>
+    <path id="Path_21" data-name="Path 21" d="M0,64.932H1.867L22.537,44.261V42.394ZM42.394,22.537h1.866L64.932,1.866V0Z" transform="translate(69.747 69.747)" fill="#acf6e4"/>
+    <path id="Path_22" data-name="Path 22" d="M0,56.519H1.76L14.125,44.154v-1.76ZM42.394,14.124h1.76L56.519,1.76V0Z" transform="translate(78.16 78.16)" fill="#acf6e4"/>
+    <path id="Path_23" data-name="Path 23" d="M0,48.106H1.654l4.057-4.057V42.394ZM42.394,5.712h1.654l4.057-4.057V0Z" transform="translate(86.572 86.573)" fill="#acf6e4"/>
+    <g id="Group_4" data-name="Group 4" transform="translate(0 0)">
+      <g id="Group_3" data-name="Group 3" clip-path="url(#clip-path)">
+        <rect id="Rectangle_16" data-name="Rectangle 16" width="199.685" height="1.095" transform="matrix(0.707, -0.707, 0.707, 0.707, 41.387, 188.278)" fill="#acf6e4"/>
+      </g>
+    </g>
+  </g>
+</svg>
