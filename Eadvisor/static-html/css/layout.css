@@ -226,6 +226,12 @@ html, body { overflow-x:hidden; }
 .testimonials .uk-slider-container { overflow:hidden; }
 .testimonials .uk-slider-items > * { box-sizing:border-box; }
 
+/* Testimonials on phones: arrows sit below the quote instead of over it */
+@media (max-width: 767px) {
+	.testimonials { border-radius:30px; padding:40px 24px 28px; }
+	.testimonials .uk-position-bottom-right { position:static !important; max-width:none; display:flex; justify-content:flex-end; gap:10px; margin-top:24px; }
+}
+
 
 /* #Footer (redesigned)
 ================================================== */
